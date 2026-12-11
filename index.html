@@ -1,0 +1,13 @@
+<button id="btn">點我</button>
+<p id="msg"></p>
+
+<script>
+  const btn = document.getElementById("btn");
+  const msg = document.getElementById("msg");
+
+  btn.addEventListener("click", function () {
+    msg.textContent = "現在時間是 " + new Date().toLocaleTimeString();
+    msg.style.color = "red";
+  });
+</script>
+
